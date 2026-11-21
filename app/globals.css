@@ -473,10 +473,10 @@ input:focus-visible {
   aspect-ratio: 1;
   grid-template: repeat(15, minmax(0, 1fr)) / repeat(15, minmax(0, 1fr));
   overflow: hidden;
-  border: 1.5px solid #dfcfb7;
+  border: 1.5px solid #c9ae87;
   border-radius: 14px;
-  background: var(--sand);
-  box-shadow: 0 4px 18px #6b4e2a14;
+  background: #f6e3c6;
+  box-shadow: 0 5px 20px #6b4e2a26;
   transform: none;
   transform-style: flat;
 }
@@ -491,21 +491,21 @@ input:focus-visible {
   grid-row: 7 / span 3;
   grid-column: 7 / span 3;
   border-radius: 8px;
-  border: 1px solid var(--line);
+  border: 1px solid #e0c9a7;
   background:
     linear-gradient(
       45deg,
       transparent calc(50% - 0.75px),
-      var(--line) calc(50% - 0.75px) calc(50% + 0.75px),
+      #e0c9a7 calc(50% - 0.75px) calc(50% + 0.75px),
       transparent calc(50% + 0.75px)
     ),
     linear-gradient(
       -45deg,
       transparent calc(50% - 0.75px),
-      var(--line) calc(50% - 0.75px) calc(50% + 0.75px),
+      #e0c9a7 calc(50% - 0.75px) calc(50% + 0.75px),
       transparent calc(50% + 0.75px)
     ),
-    #ffffff;
+    #fffdf7;
   pointer-events: none;
 }
 
@@ -515,35 +515,35 @@ input:focus-visible {
   min-width: 0;
   min-height: 0;
   place-items: center;
-  border: 0.5px solid #f0e4d2;
-  background: #fffdf9;
+  border: 0.5px solid #e2cfb1;
+  background: #fffaf0;
 }
 
 .board-cell.base-area {
   border-color: transparent;
-  background: color-mix(in srgb, var(--player-color), #fffdf9 76%);
+  background: color-mix(in srgb, var(--player-color), #fffdf9 30%);
 }
 
 .board-cell.home-pad {
-  border: 1px solid color-mix(in srgb, var(--player-color), #fff 60%);
+  border: 1px solid color-mix(in srgb, var(--player-color), #fff 38%);
   border-radius: 35%;
-  background: #fff;
-  box-shadow: inset 0 0 0 1px #eee1cc, 0 2px 3px #6b4e2a14;
+  background: color-mix(in srgb, var(--player-color), #fff 84%);
+  box-shadow: inset 0 0 0 1px #e6d3b7, 0 2px 3px #6b4e2a1f;
 }
 
 .board-cell.track-cell {
   z-index: 1;
-  border-color: #ece0cb;
+  border-color: #dcc5a4;
 }
 
 .board-cell.start-cell {
-  background: color-mix(in srgb, var(--player-color), #fff 70%);
-  box-shadow: inset 0 0 0 2px var(--player-color), inset 0 0 10px #6b4e2a10;
+  background: color-mix(in srgb, var(--player-color), #fff 45%);
+  box-shadow: inset 0 0 0 2px var(--player-color), inset 0 0 10px #6b4e2a1f;
 }
 
 .board-cell.home-lane-cell {
-  border-color: #fff;
-  background: color-mix(in srgb, var(--player-color), #fff 62%);
+  border-color: #fffdf7;
+  background: color-mix(in srgb, var(--player-color), #fff 40%);
 }
 
 /* Cell lane yang berada di area tengah dibiarkan tembus supaya segitiga
@@ -560,7 +560,7 @@ input:focus-visible {
 }
 
 .safe-star {
-  color: #d9c9a8;
+  color: #b08e58;
   font-size: clamp(6px, 1.2vw, 12px);
   line-height: 1;
 }
